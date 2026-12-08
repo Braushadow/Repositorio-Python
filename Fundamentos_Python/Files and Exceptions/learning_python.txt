@@ -1,0 +1,5 @@
+In python you can define variables
+In python you can delete blank spaces 
+In python you can make lists and tuples
+In python you can define dictionaries
+In python you can make loops
